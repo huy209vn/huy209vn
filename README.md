@@ -1,16 +1,23 @@
-## Hi there 👋
+## 📊 GitHub Analytics
 
-<!--
-**huy209vn/huy209vn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+![Stats](https://github-readme-stats.vercel.app/api?username=huy209vn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Streak](https://streak-stats.demolab.com/?user=huy209vn&theme=tokyonight&hide_border=true)
+
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=huy209vn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+
+</div>
+
+### Detailed Contribution Activity
+
+<div align="center">
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=huy209vn&theme=tokyo-night&hide_border=true)
+
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huy209vn&theme=tokyonight)
+
+</div>
+
+---
