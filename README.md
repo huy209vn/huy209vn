@@ -1,3 +1,14 @@
+
+**neural networks are universal function approximators.**
+
+you have a lot of points. each point is an input and its output. the neural network is a function with a lot of parameters, like little knobs. it tunes those knobs itself, gradually, very gradually, so it can shape into the function behind those points: the one that takes those inputs and gives back those outputs, with minimal error.
+
+> that function isn't written down anywhere. but you gotta understand that functions are just input/output machines. and if you have inputs and outputs, you can try to find the function.
+
+in the end you've got a function shaped by that "dataset," that bunch of points. **it approximated that hidden function.**
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
